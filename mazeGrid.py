@@ -5,7 +5,6 @@ class mazeCell:
 
     def __init__(self):
         self.type = 1
-        #0 = free
         #1 = wall
         #2 = visited
 
@@ -90,7 +89,6 @@ class mazeGrid:
             if (len(choices) == 0):
                 trackback.pop(0)
                 random.shuffle(trackback)
-
-            time.sleep(0.005)
-            self.GridPrint()
-        return
+            else:
+                time.sleep(0.005)
+                self.GridPrint()
